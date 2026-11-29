@@ -273,6 +273,9 @@
     <string name="edit">Edit</string>
     <string name="edit_category">Edit category</string>
     <string name="tracking">Tracking</string>
+    <string name="link_tracker">Link to tracker</string>
+    <string name="link_tracker_description">Sync reading progress, status, and score automatically</string>
+    <string name="link">Link</string>
     <string name="empty_favourite_categories">No favorite categories</string>
     <string name="logout">Log out</string>
     <string name="bookmark_add">Add bookmark</string>
